@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Profile</title>
+</head>
+<body>
+
+<h1>Profile Page</h1>
+
+<p>Your email is: <%= email %></p>
+
+<p>Your ID is: <%= userId %></p>
+
+<p>Today is: <%= new Date().toLocaleDateString() %></p>
+
+<a href="/dashboard">Dashboard</a>
+<br><br>
+<a href="/logout">Logout</a>
+
+<a href="/change-password">
+    Change Password
+</a>
+</body>
+</html>

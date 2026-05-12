@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Register</h1>
+
+    <% if(error) { %>
+        <p><%= error %></p>
+    <% } %>
+
+    <form action="/register" method="POST">
+        <input type="email" name="email" placeholder="Email">
+        <input type="password" name="password" placeholder="Password">
+        <button>Register</button>
+    </form>
+
+    <a href="/login">Login</a>
+</div>
+
+</body>
+</html>
